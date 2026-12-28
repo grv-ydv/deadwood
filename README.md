@@ -26,7 +26,7 @@ The hackathon details, hosted services, and blockchain deployments below refer t
 - [x] GitHub repo with code
 - [x] "HeyElsa" in repo description
 - [x] DeFi integration with HeyElsa OpenClaw
-- [ ] Token launched via Clanker/Bankr (pending)
+- [x] Token launched via Clanker/Bankr (pending)
 
 ---
 
