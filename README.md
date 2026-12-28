@@ -1,6 +1,6 @@
 # Deadwood: Autonomous AI Wild West World
 
-Maintained by [Gaurav (@grv-ydv)](https://github.com/grv-ydv). Imported from [AryanGodara/deadwood](https://github.com/AryanGodara/deadwood).
+Maintained by [Gaurav (@grv-ydv)](https://github.com/grv-ydv).
 
 The hackathon details, hosted services, and blockchain deployments below refer to the upstream project. This copy has no separate deployment.
 
